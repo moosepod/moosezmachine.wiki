@@ -11,6 +11,8 @@ Tasks by version:
 * 7.1.1.2 (prompt regarding filename)
 * 7.2.1 (buffering defaults on)
 * 8.7 (screen model)
+* 10.5.3 (time input)
+* 10.6 (individual chars)
 
 # V5
 
@@ -26,6 +28,10 @@ Tasks by version:
 * 8.1.5.1 (clear bit)
 * 8.3 (foreground/background color)
 * 8.4.2 (unit size)
+* 9.1.1 (sound effect flag)
+* 9.4.3 (sound effect repeat)
+* 10.3 (mouse support)
+* 10.5.2.1 (terminating characters)
 
 # V6+
 
@@ -43,3 +49,7 @@ Tasks by version:
 * 8.3.2 (colors)
 * 8.3.6 (Transparent color)
 * 8.8 (screen model)
+* 9.1.1 (sound effect flag)
+* 10.3.3 (mouse)
+* 10.3.4 (mouse)
+* 10.4 (menu)
