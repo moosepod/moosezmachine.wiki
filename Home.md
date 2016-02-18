@@ -11,6 +11,7 @@ Tasks by version:
 
 * 3.5.5 (alphabet table)
 * 3.8.5.2 (unicode table)
+* 5.3 (extended form instructions)
 
 # V6+
 
