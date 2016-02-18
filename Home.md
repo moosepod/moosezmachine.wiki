@@ -13,6 +13,11 @@ Tasks by version:
 * 8.7 (screen model)
 * 10.5.3 (time input)
 * 10.6 (individual chars)
+* 11 (flags)
+* 11.1.3.1 (interp version
+* 12.2 (object table size)
+* 12.3.2 (object table)
+* 12.4.2 (property table size)
 
 # V5
 
@@ -53,3 +58,4 @@ Tasks by version:
 * 10.3.3 (mouse)
 * 10.3.4 (mouse)
 * 10.4 (menu)
+* 11.1.3 (interpreter number matters)
