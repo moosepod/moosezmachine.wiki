@@ -10,6 +10,7 @@ Tasks by version:
 * 6.4.1 (# of routine vars)
 * 7.1.1.2 (prompt regarding filename)
 * 7.2.1 (buffering defaults on)
+* 8.7 (screen model)
 
 # V5
 
@@ -20,7 +21,12 @@ Tasks by version:
 * 6.1.4 (clear bit on save state)
 * 6.4 (routine calls)
 * 7.6 (file access)
- 
+* 8.1 (fixed pitch deprecated)
+* 8.1.1 (font width/height written)
+* 8.1.5.1 (clear bit)
+* 8.3 (foreground/background color)
+* 8.4.2 (unit size)
+
 # V6+
 
 * 3.8.2.2, 3.8.2.3 (tab, sentence space)
@@ -31,3 +37,9 @@ Tasks by version:
 * 6.4 (routine calls)
 * 7.1.1.1 (read opcode)
 * 7.2.2 (buffer flag per window)
+* 8.1.1 (font width/height written)
+* 8.3 (foreground/background color)
+* 8.3.1 (additional colors)
+* 8.3.2 (colors)
+* 8.3.6 (Transparent color)
+* 8.8 (screen model)
