@@ -18,6 +18,7 @@ Tasks by version:
 * 12.2 (object table size)
 * 12.3.2 (object table)
 * 12.4.2 (property table size)
+* 13.4 (dictionary)
 
 # V5
 
@@ -59,3 +60,45 @@ Tasks by version:
 * 10.3.4 (mouse)
 * 10.4 (menu)
 * 11.1.3 (interpreter number matters)
+
+# Opcodes
+
+## V4
+* call_2s routine arg1 -> (result)
+* call_1s routine -> (result)
+* 0OP:181
+* 0OP:182
+* call_vs routine ...0 to 3 args... -> (result)
+* VAR:228
+* call_vs2 routine ...0 to 7 args... -> (result)
+* erase_window window
+* erase_line value
+* set_cursor line column
+* get_cursor array
+* set_text_style style
+* buffer_mode flag
+* read_char 1 time routine -> (result)
+* scan_table x table len form -> (result)
+
+## V5
+* call_2n routine arg1
+* set_colour foreground background
+* throw value stack-frame
+* call_1n routine
+* 0OP:181
+* 0OP:182
+*  0OP:185
+* piracy ?(label)
+* VAR:228
+* VAR:243
+* VAR:245
+* VAR:248-VAR:255
+* EXT optcodes
+
+## V6
+
+* set_colour foreground background window
+* VAR:233
+* erase_line pixels
+* set_cursor line column window
+* EXT optcodes
