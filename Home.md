@@ -19,6 +19,7 @@ Tasks by version:
 * 12.3.2 (object table)
 * 12.4.2 (property table size)
 * 13.4 (dictionary)
+* set_status should be a nop
 
 # V5
 
